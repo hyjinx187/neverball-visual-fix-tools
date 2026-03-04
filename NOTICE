@@ -1,0 +1,18 @@
+Neverball Visual Fix Tools - Notices
+
+This repository provides helper automation for repairing visual assets
+in local Neverball installs.
+
+Upstream project attribution:
+- Project: Neverball
+- Website: https://neverball.org/
+- Source: https://github.com/Neverball/neverball
+- Original author: Robert Kooima
+- Contributors: See upstream doc/authors.txt
+
+Licensing note:
+- Neverball is licensed under GPL-2.0-or-later (with additional third-party
+  license notices in upstream LICENSE.md and doc/legal/).
+- This helper repository does not include full Neverball assets.
+- Script snippets that mirror canonical Neverball item map/material definitions
+  are provided with attribution to the upstream project.

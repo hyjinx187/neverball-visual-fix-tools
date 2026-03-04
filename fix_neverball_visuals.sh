@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-2.0-or-later
+# Copyright (C) 2026 Kyle
+# Includes canonical item map/material values derived from the Neverball project.
 set -euo pipefail
 
 NBD="${NBD:-/run/media/kyle/SD64/neverball}"
