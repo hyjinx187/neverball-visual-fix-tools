@@ -1,5 +1,12 @@
 # Neverball Visual Fix Tools
 
+> [!WARNING]
+> This repository is deprecated and archived.
+>
+> Use the full Neverball repackage repository instead:
+> - https://github.com/hyjinx187/neverball-gsg
+> - Latest release: https://github.com/hyjinx187/neverball-gsg/releases/latest
+
 Utilities for restoring Neverball item visuals (coins, grow, shrink) on SD-card deployments.
 
 ## What This Repo Contains
