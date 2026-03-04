@@ -40,6 +40,44 @@ STAGE=/tmp/nb_item_only_stage \
 /var/home/kyle/neverball_tools/fix_neverball_visuals.sh
 ```
 
+## CFW Install (SD Card Workflow)
+
+These steps match the common setup where Neverball lives on your handheld SD card at:
+
+`/run/media/kyle/SD64/neverball`
+
+1. Connect the SD card and confirm the Neverball folder exists:
+
+```bash
+ls -la /run/media/kyle/SD64/neverball
+```
+
+2. Copy this tool folder onto your workstation (or keep it in your home dir) and ensure the script is executable:
+
+```bash
+chmod +x /var/home/kyle/neverball_tools/fix_neverball_visuals.sh
+```
+
+3. Run the fix against the SD-card install (unattended):
+
+```bash
+NBD=/run/media/kyle/SD64/neverball \
+/var/home/kyle/neverball_tools/fix_neverball_visuals.sh
+```
+
+4. Safely eject/sync the SD card:
+
+```bash
+sync
+```
+
+5. Reinsert card in the device, fully quit Neverball if running, then relaunch.
+
+Notes:
+- The script creates a timestamped backup of `data/` before changes.
+- If your CFW mounts SD differently, set `NBD` to that path.
+- If your `mapc` is not at `/tmp/neverball-src/mapc`, set `SRC` accordingly.
+
 ## Safety
 
 - Creates a timestamped backup of live `data/` before replacement.
